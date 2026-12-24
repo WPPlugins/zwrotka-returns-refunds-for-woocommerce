@@ -1,0 +1,9 @@
+body{font:14px/1.5 sans-serif;color:#000;margin:2em auto;max-width:42em;padding:0 1em}
+h1{font-size:1.6em;margin:0 0 .5em}
+.zw-number{font-size:2.2em;font-weight:700;letter-spacing:.04em;margin:.2em 0}
+.zw-qr{width:9em;height:9em;margin:.5em 0}
+.zw-qr svg{width:100%;height:100%}
+.zw-line{border-bottom:1px solid #000;height:2em;margin:.3em 0}
+.zw-note{font-size:.85em}
+address{font-style:normal;white-space:pre-line}
+@media print{.zw-no-print{display:none}body{margin:0}}

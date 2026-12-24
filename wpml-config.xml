@@ -1,0 +1,34 @@
+<wpml-config>
+	<admin-texts>
+		<key name="wa_zwrotka_settings">
+			<key name="withdrawal_button_label"/>
+			<key name="reasons">
+				<key name="*"/>
+			</key>
+		</key>
+		<key name="wa_zwrotka_forms">
+			<key name="*">
+				<key name="title"/>
+				<key name="button_label"/>
+				<key name="reasons">
+					<key name="*"/>
+				</key>
+				<key name="fields">
+					<key name="*">
+						<key name="label"/>
+						<key name="description"/>
+						<key name="help"/>
+						<key name="options">
+							<key name="*"/>
+						</key>
+					</key>
+				</key>
+			</key>
+		</key>
+		<key name="wa_zwrotka_custom_statuses">
+			<key name="*">
+				<key name="label"/>
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>

@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wa-zwrotka/return-form",
+	"title": "Returns and complaints form",
+	"category": "widgets",
+	"icon": "undo",
+	"description": "Withdrawal, complaint and cancellation form for orders.",
+	"textdomain": "zwrotka-returns-refunds-for-woocommerce",
+	"attributes": {
+		"types": { "type": "string", "default": "" },
+		"show_items": { "type": "boolean" },
+		"title": { "type": "string", "default": "" },
+		"intro": { "type": "string", "default": "" },
+		"button_label": { "type": "string", "default": "" },
+		"confirm_label": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "color": { "background": true, "text": true, "link": true }, "typography": { "fontSize": true, "lineHeight": true }, "spacing": { "margin": true, "padding": true }, "__experimentalBorder": { "radius": true, "width": true, "color": true } },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,19 @@
+{
+	"name": "zwrotka",
+	"version": "1.0.0",
+	"private": true,
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"env:start": "wp-env start",
+		"test": "wp-env run tests-cli --env-cwd=wp-content/plugins/zwrotka vendor/bin/phpunit",
+		"lint:php": "composer lint",
+		"build": "wp-scripts build --webpack-src-dir=blocks --output-path=build",
+		"build:release": "php bin/build-release.php",
+		"start": "wp-scripts start --webpack-src-dir=blocks --output-path=build"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^10.0.0",
+		"@wordpress/scripts": "^30.0.0",
+		"qrcode-generator": "^2.0.4"
+	}
+}

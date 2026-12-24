@@ -1,0 +1,35 @@
+{
+	"name": "webasedi/zwrotka",
+	"description": "Zwrotka - returns, complaints and courier labels for WooCommerce.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9",
+		"yoast/phpunit-polyfills": "^2",
+		"wp-phpunit/wp-phpunit": "^6.4",
+		"roots/wordpress-no-content": "^6.4",
+		"wp-coding-standards/wpcs": "^3",
+		"phpcompatibility/phpcompatibility-wp": "^2",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1"
+	},
+	"autoload": {
+		"psr-4": {
+			"WebAsedi\\Zwrotka\\": "src/"
+		}
+	},
+	"config": {
+		"platform": { "php": "7.4.33" },
+		"allow-plugins": {
+			"roots/wordpress-core-installer": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"test": "phpunit",
+		"lint": "phpcs",
+		"build:release": "php bin/build-release.php"
+	}
+}
