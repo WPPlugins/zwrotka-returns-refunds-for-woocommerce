@@ -43,14 +43,15 @@ final class RequestPostType {
 				'labels'          => array(
 					'name'          => __( 'Returns and complaints', 'zwrotka-returns-refunds-for-woocommerce' ),
 					'singular_name' => __( 'Request', 'zwrotka-returns-refunds-for-woocommerce' ),
+					'edit_item'     => __( 'Request', 'zwrotka-returns-refunds-for-woocommerce' ),
 					'menu_name'     => __( 'Returns', 'zwrotka-returns-refunds-for-woocommerce' ),
 				),
 				'public'          => false,
 				'show_ui'         => true,
 				'show_in_menu'    => Prefix::DASH,
 				'show_in_rest'    => false,
-				// Read-only data: no title, editor or publish box.
-				'supports'        => array(),
+				// Read-only data: no title, editor or publish box. An empty array would bring WordPress's default title and editor back.
+				'supports'        => false,
 				// All caps are one primitive; mapping it as a meta cap makes current_user_can() fail without a post ID.
 				'map_meta_cap'    => false,
 				'capability_type' => 'post',

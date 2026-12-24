@@ -7,7 +7,7 @@ Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 8.0
 WC tested up to: 10.9
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,7 +91,7 @@ EU Directive 2023/2673 (art. 11a) requires online stores to provide a clearly la
 
 = Manual Installation =
 
-1. Upload the `zwrotka-returns-refunds-for-woocommerce` folder to `/wp-content/plugins/` (or upload `zwrotka-returns-refunds-for-woocommerce-1.0.0.zip` via **Plugins → Add New → Upload Plugin**).
+1. Upload the `zwrotka-returns-refunds-for-woocommerce` folder to `/wp-content/plugins/` (or upload the plugin ZIP via **Plugins → Add New → Upload Plugin**).
 2. Activate the plugin through the **Plugins** screen.
 
 = First-Time Setup =
@@ -206,6 +206,11 @@ Zwrotka makes **no external API calls by default** and collects **no telemetry**
 
 == Changelog ==
 
+= 1.0.1 =
+* Fixed: the request screen showed an empty text editor and an "Edit Post" heading above the request details.
+* Fixed: the progress line in the setup wizard crossed out the step numbers.
+* Fixed: the request details showed the internal name of the refund method instead of its label.
+
 = 1.0.0 =
 * Initial release: free WooCommerce returns, complaints, cancellations, exchanges, repairs, and EU Directive 2023/2673 (art. 11a) withdrawal function with SHA-256 hash-chained evidence log.
 * Added 9-field form builder, live form preview, global exclusions, conditional visibility rules, per-product/category overrides (withdrawal days, warranty months, art. 38 exclusions), auto-accept complaints, and protected file uploads.
@@ -215,6 +220,9 @@ Zwrotka makes **no external API calls by default** and collects **no telemetry**
 * Added automatic page creation, 8-step Setup Wizard, Action Scheduler background jobs, reports, UTF-8 BOM CSV export, REST API (`wa-zwrotka/v1`), 3 Gutenberg blocks, 4 shortcodes, Elementor widget, HPOS & Checkout Blocks compatibility, GDPR exporter/eraser, WPML config, and complete Polish & English translations.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Fixes the display of the request screen and the setup wizard.
 
 = 1.0.0 =
 First public release of Zwrotka — free WooCommerce returns, refunds, complaints, and EU art. 11a withdrawal management.

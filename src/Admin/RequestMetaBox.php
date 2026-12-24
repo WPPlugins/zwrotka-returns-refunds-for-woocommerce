@@ -11,6 +11,7 @@ use WebAsedi\Zwrotka\Compliance\AbuseSignal;
 use WebAsedi\Zwrotka\Compliance\DeadlineGuard;
 use WebAsedi\Zwrotka\Compliance\EvidenceLog;
 use WebAsedi\Zwrotka\Forms\FormConfig;
+use WebAsedi\Zwrotka\Frontend\FormRenderer;
 use WebAsedi\Zwrotka\Frontend\ReturnSlip;
 use WebAsedi\Zwrotka\Frontend\UploadHandler;
 use WebAsedi\Zwrotka\Prefix;
@@ -155,7 +156,7 @@ final class RequestMetaBox {
 		$rows[ __( 'Evidence log', 'zwrotka-returns-refunds-for-woocommerce' ) ] = '<a href="' . esc_url( EvidenceLog::print_url( $request ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'Open printable view', 'zwrotka-returns-refunds-for-woocommerce' ) . '</a>';
 		$rows[ __( 'Return slip', 'zwrotka-returns-refunds-for-woocommerce' ) ]  = '<a href="' . esc_url( ReturnSlip::url( $request, false ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'Open printable slip', 'zwrotka-returns-refunds-for-woocommerce' ) . '</a>';
 		if ( '' !== $request->refund_method() ) {
-			$rows[ __( 'Refund method', 'zwrotka-returns-refunds-for-woocommerce' ) ] = esc_html( $request->refund_method() );
+			$rows[ __( 'Refund method', 'zwrotka-returns-refunds-for-woocommerce' ) ] = esc_html( FormRenderer::refund_labels()[ $request->refund_method() ] ?? $request->refund_method() );
 		}
 		if ( '' !== $request->bank_account() ) {
 			$rows[ __( 'Bank account', 'zwrotka-returns-refunds-for-woocommerce' ) ] = esc_html( $request->bank_account() );

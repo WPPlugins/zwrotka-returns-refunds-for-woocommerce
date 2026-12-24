@@ -31,7 +31,7 @@
 .wa-zwrotka-progress li::before { content: ""; position: absolute; top: 15px; left: -50%; width: 100%; height: 2px; background: #dcdcde; }
 .wa-zwrotka-progress li:first-child::before { display: none; }
 .wa-zwrotka-progress li.is-done::before, .wa-zwrotka-progress li.is-current::before { background: #2271b1; }
-.wa-zwrotka-progress a { position: relative; display: block; color: #50575e; text-decoration: none; font-size: 12px; }
+.wa-zwrotka-progress a { position: relative; z-index: 1; display: block; color: #50575e; text-decoration: none; font-size: 12px; }
 .wa-zwrotka-progress .num { display: block; width: 32px; height: 32px; line-height: 32px; margin: 0 auto 6px; border-radius: 50%; background: #fff; border: 2px solid #dcdcde; font-weight: 600; box-sizing: border-box; line-height: 28px; }
 .wa-zwrotka-progress .is-current .num { background: #2271b1; border-color: #2271b1; color: #fff; box-shadow: 0 0 0 4px #dbe9f5; }
 .wa-zwrotka-progress .is-done .num { background: #2271b1; border-color: #2271b1; color: transparent; position: relative; }

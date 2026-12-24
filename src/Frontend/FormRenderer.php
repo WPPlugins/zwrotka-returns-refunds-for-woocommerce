@@ -235,12 +235,7 @@ final class FormRenderer {
 					'field_errors'   => (array) ( $result['field_errors'] ?? array() ),
 					'field_refs'     => (array) ( $result['field_refs'] ?? array() ),
 					'refund_methods' => array_values( array_diff( (array) Options::get( 'refund_methods' ), is_user_logged_in() ? array() : array( 'wallet' ) ) ),
-					'refund_labels'  => array(
-						'original'      => __( 'Original payment method', 'zwrotka-returns-refunds-for-woocommerce' ),
-						'bank_transfer' => __( 'Bank transfer', 'zwrotka-returns-refunds-for-woocommerce' ),
-						'coupon'        => __( 'Store coupon', 'zwrotka-returns-refunds-for-woocommerce' ),
-						'wallet'        => __( 'Store credit', 'zwrotka-returns-refunds-for-woocommerce' ),
-					),
+					'refund_labels'  => self::refund_labels(),
 					'max_files'      => (int) Options::get( 'uploads_max_files' ),
 					'accept'         => '.' . implode( ',.', array_keys( ( new UploadHandler() )->allowed_mimes() ) ),
 					'button_label'   => '' !== $button ? $button : ( $only_withdrawal ? (string) Options::get( 'withdrawal_button_label' ) : __( 'Continue', 'zwrotka-returns-refunds-for-woocommerce' ) ),
@@ -248,6 +243,20 @@ final class FormRenderer {
 			)
 		);
 		return (string) ob_get_clean();
+	}
+
+	/**
+	 * Refund method labels.
+	 *
+	 * @return array<string,string>
+	 */
+	public static function refund_labels(): array {
+		return array(
+			'original'      => __( 'Original payment method', 'zwrotka-returns-refunds-for-woocommerce' ),
+			'bank_transfer' => __( 'Bank transfer', 'zwrotka-returns-refunds-for-woocommerce' ),
+			'coupon'        => __( 'Store coupon', 'zwrotka-returns-refunds-for-woocommerce' ),
+			'wallet'        => __( 'Store credit', 'zwrotka-returns-refunds-for-woocommerce' ),
+		);
 	}
 
 	/**
